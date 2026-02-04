@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>TestPlan_Anindya</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+</head>
+<body>
+<h1 id="test-plan-healthconnect">Test Plan — HealthConnect</h1>
+<p>Candidate: Anindya Date: 2026-01-23 Version: 1.0</p>
+<h2 id="cover-table-of-contents">Cover / Table of Contents</h2>
+<ul>
+<li>Introduction &amp; Scope</li>
+<li>Test Strategy</li>
+<li>Test Environment</li>
+<li>Resource Planning</li>
+<li>Risk Assessment</li>
+<li>Defect Management</li>
+<li>Appendix: Test Data &amp; Commands</li>
+</ul>
+<h2 id="introduction-scope">1. Introduction &amp; Scope</h2>
+<p>1.1 Application overview</p>
+<p>HealthConnect is a telemedicine platform connecting patients and
+healthcare providers for virtual consultations and health management.
+The stack is React (frontend), Node.js + Express (backend), and SQLite
+database. Deployment uses Docker + Docker Compose. Live test URL:
+http://18.142.250.249:5000/.</p>
+<p>1.2 Testing objectives</p>
+<ul>
+<li>Validate critical user journeys for Patients and Doctors
+(registration, appointment booking, video consults, payments, medical
+record access).</li>
+<li>Produce a reproducible Sanity suite (20–30 cases) and a
+comprehensive Regression suite (80–120 cases).</li>
+<li>Deliver a maintainable UI automation framework (POM) automating the
+Sanity suite (15–20 tests) with cross-browser support and HTML
+reporting.</li>
+<li>Demonstrate effective use of AI tools for productivity while
+ensuring accuracy and explainability of submitted artifacts.</li>
+</ul>
+<p>1.3 In-scope</p>
+<ul>
+<li>Functional flows for Patient and Doctor portals (registration,
+profile, booking, consults, payments, records).</li>
+<li>UI automation of Sanity tests and API tests for auth and
+appointments (where applicable).</li>
+<li>Regression test case design covering positive, negative, edge,
+security, and basic performance checks at a functional level.</li>
+</ul>
+<p>1.4 Out-of-scope</p>
+<ul>
+<li>Full performance/stress testing beyond lightweight checks (&lt;5% of
+regression scope).</li>
+<li>Deep security/audit (only surface-level security test cases
+included).</li>
+<li>Non-functional infrastructure provisioning (CI runner setup beyond a
+sample workflow).</li>
+</ul>
+<h2 id="test-strategy">2. Test Strategy</h2>
+<p>2.1 Testing levels</p>
+<ul>
+<li>Unit Testing: Owned by the development team (not required for this
+assessment).</li>
+<li>Integration Testing: Focus on API contracts (auth, appointment
+booking, payments). Use Postman or integration tests where useful.</li>
+<li>System Testing: End-to-end functional tests across frontend and
+backend.</li>
+<li>End-to-End (E2E): UI-driven automation for high-value user journeys
+(Sanity scope).</li>
+</ul>
+<p>2.2 Testing types</p>
+<ul>
+<li>Functional: Core feature validation for both roles.</li>
+<li>UI: Visual and interaction checks (forms, navigation, error
+messages).</li>
+<li>Integration/API: Authentication, appointment endpoints, payment flow
+stubs.</li>
+<li>Negative &amp; Edge-case: Invalid inputs, expired sessions,
+concurrency where applicable.</li>
+<li>Security (basic): Input validation, role-based access checks, JWT
+token expiry handling.</li>
+<li>Performance (basic): Page load timings for critical pages and API
+response times for auth/appointments.</li>
+</ul>
+<p>2.3 Entry Criteria</p>
+<ul>
+<li>Application reachable at <code>http://18.142.250.249:5000/</code>
+and responsive.</li>
+<li>Docker Compose or local start commands produce a running frontend
+and backend.</li>
+<li>Sanity smoke tests (critical flows) execute successfully.</li>
+</ul>
+<p>2.4 Exit Criteria</p>
+<ul>
+<li>All planned Sanity tests pass.</li>
+<li>High-severity defects (P0) are fixed or have accepted mitigations
+documented.</li>
+<li>Automation tests execute successfully and generate HTML reports with
+screenshots for failures.</li>
+</ul>
+<h2 id="test-environment">3. Test Environment</h2>
+<p>3.1 Hardware / Software</p>
+<ul>
+<li>Host: Any modern dev machine or CI runner (Linux/Windows/Mac) with
+Docker support.</li>
+<li>Browser: Chrome, Firefox, Edge (latest stable and one previous major
+where possible).</li>
+<li>Node.js (if running automation in Node): Node 18.x recommended.</li>
+<li>Test frameworks: Playwright/Cypress/Selenium as chosen by
+participant.</li>
+<li>DB: SQLite (local file). Tests should either use a disposable DB
+file or seed/reset between runs.</li>
+</ul>
+<p>3.2 Test data requirements</p>
+<ul>
+<li>Seed data for Doctors, Patients, and Appointments will be created
+via UI self-registration or seed scripts.</li>
+<li>Test data files should be externalized under <code>testdata/</code>
+in CSV/JSON/YAML formats.</li>
+<li>Sensitive data: No real PHI; use synthetic realistic data. Do not
+include real credentials in submissions.</li>
+</ul>
+<p>3.3 Environment setup details</p>
+<p>Recommended quick start (if Docker Compose provided):</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Windows PowerShell example</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>docker-compose up <span class="op">--</span>build</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co"># or for detached</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>docker-compose up <span class="op">-</span>d <span class="op">--</span>build</span></code></pre></div>
+<p>If running without Docker Compose:</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cd</span> backend</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>npm ci</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>npm run <span class="fu">start</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="fu">cd</span> <span class="op">../</span>frontend</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>npm ci</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>npm run <span class="fu">start</span></span></code></pre></div>
+<p>Database seed/reset (example instruction to include in README):</p>
+<ul>
+<li>Place <code>healthconnect_seed.sqlite</code> in
+<code>backend/data/</code> or run <code>npm run seed</code> (if seed
+script provided).</li>
+<li>Automation README must include exact seed/reset commands used for
+reproducibility.</li>
+</ul>
+<h2 id="resource-planning">4. Resource Planning</h2>
+<p>4.1 Roles &amp; responsibilities</p>
+<ul>
+<li>Candidate (Anindya): Test planning, manual test suites, automation
+framework, execution evidence, and submission.</li>
+<li>Reviewers: Assigned QA lead(s) who will validate deliverables and
+run the automation if needed.</li>
+</ul>
+<p>4.2 Tools and technologies</p>
+<ul>
+<li>Automation: Playwright (TypeScript) or Selenium (Python/Java) —
+participant choice. Provide package manifest and lockfile.</li>
+<li>Reporting: HTML (Playwright’s built-in, Mochawesome, or Allure) and
+JUnit XML for CI.</li>
+<li>Test case authoring: Excel (.xlsx).</li>
+<li>Version control: Git (if uploading to GitHub, include sample
+<code>.github/workflows</code> optionally).</li>
+</ul>
+<p>4.3 Timeline &amp; milestones (3-week plan compressed to one-week
+assessment)</p>
+<ul>
+<li>Day 1: Explore application, finalize test plan (this document),
+start Sanity test design.</li>
+<li>Day 2–3: Complete Sanity test cases and begin automation
+scaffold.</li>
+<li>Day 4–5: Implement minimum 15–20 automated sanity tests and create
+example reports.</li>
+<li>Day 6: Complete regression test suite drafting and polish
+artifacts.</li>
+<li>Day 7: Final execution, evidence collection, package deliverables,
+and submit.</li>
+</ul>
+<h2 id="risk-assessment">5. Risk Assessment</h2>
+<p>5.1 Potential risks</p>
+<ul>
+<li>Live integrations (payments, video) may be unstable or
+rate-limited.</li>
+<li>Network or host (<code>18.142.250.249</code>) temporary
+downtime.</li>
+<li>Flaky UI selectors causing nondeterministic failures.</li>
+<li>Time constraints (one-week deliverable window).</li>
+</ul>
+<p>5.2 Mitigation strategies</p>
+<ul>
+<li>Mock or stub unstable third-party integrations and document the
+approach.</li>
+<li>Implement robust selectors (data-test-id attributes) and explicit
+waits; capture screenshots on failure.</li>
+<li>Use DB seeding/reset to ensure consistent test state between
+runs.</li>
+<li>Prioritize high-value flows; keep scope focused on Sanity automation
+first.</li>
+</ul>
+<h2 id="defect-management">6. Defect Management</h2>
+<p>6.1 Defect lifecycle</p>
+<ul>
+<li>Detect -&gt; Log -&gt; Triage -&gt; Fix or Mitigate -&gt; Verify
+-&gt; Close.</li>
+<li>Use a simple CSV or the Excel test suite to link failing cases to
+defect IDs.</li>
+</ul>
+<p>6.2 Severity and priority classification (example mapping)</p>
+<ul>
+<li>Severity: S1 (Blocker), S2 (Major), S3 (Minor), S4 (Trivial).</li>
+<li>Priority: P0 (Immediate), P1 (High), P2 (Medium), P3 (Low).</li>
+</ul>
+<p>6.3 Reporting process</p>
+<ul>
+<li>Document defects in <code>defects.csv</code> or in the test suite
+with columns (Defect ID, Summary, Steps to Reproduce, Severity,
+Priority, Status, Assigned To, Notes).</li>
+<li>Include screenshots and HTML report snippets in the defect record
+when possible.</li>
+</ul>
+<h2 id="appendix-test-data-commands">Appendix: Test Data &amp;
+Commands</h2>
+<ul>
+<li>Base URL for tests: <code>http://18.142.250.249:5000/</code></li>
+<li>Recommended seed files and example locations:
+<code>backend/data/healthconnect_seed.sqlite</code> and
+<code>testdata/*.json</code></li>
+<li>Recommended commands to generate PDF/DOCX from this Markdown
+(optional):</li>
+</ul>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Using pandoc (if installed)</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>pandoc TestPlan_Anindya<span class="op">.</span><span class="fu">md</span> <span class="op">-</span>o TestPlan_Anindya<span class="op">.</span><span class="fu">pdf</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>pandoc TestPlan_Anindya<span class="op">.</span><span class="fu">md</span> <span class="op">-</span>o TestPlan_Anindya<span class="op">.</span><span class="fu">docx</span></span></code></pre></div>
+<h2 id="notes-next-steps">Notes &amp; next steps</h2>
+<ul>
+<li>I will convert this draft to PDF/DOCX if you want — permit me to run
+the conversion here, or run the pandoc commands locally and upload the
+generated files.</li>
+<li>Next: I will begin Task 2 (Sanity Test Suite design). If you want a
+different structure or more detail in any section, tell me now.</li>
+</ul>
+</body>
+</html>

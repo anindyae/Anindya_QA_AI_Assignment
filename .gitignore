@@ -1,0 +1,7 @@
+.venv/
+AutomationFramework_Anindya/node_modules/
+AutomationFramework_Anindya/test-results/
+AutomationFramework_Anindya/reports/
+AutomationFramework_Anindya/playwright-report/
+AutomationFramework_Anindya/.env
+.DS_Store

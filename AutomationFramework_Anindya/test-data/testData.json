@@ -1,0 +1,56 @@
+{
+  "baseUrl": "http://18.142.250.249:5000",
+  "patient": {
+    "email": "john.doe@patient.com",
+    "password": "jd@HCC",
+    "name": "John Doe"
+  },
+  "doctor": {
+    "email": "jane.doe@doctor.com",
+    "password": "jd@HCC",
+    "name": "Jane Doe"
+  },
+  "registration": {
+    "patient": {
+      "firstName": "Test",
+      "lastName": "Patient",
+      "phone": "5550123456",
+      "gender": "male",
+      "dob": "1990-01-15",
+      "password": "TestPass@123"
+    },
+    "doctor": {
+      "firstName": "Test",
+      "lastName": "Doctor",
+      "license": "MED-LIC-12345",
+      "specialty": "General Medicine",
+      "qualification": "MBBS",
+      "experienceYears": "10",
+      "consultationFee": "100",
+      "bio": "Sample bio text",
+      "phone": "5550123456",
+      "gender": "male",
+      "password": "TestPass@123"
+    }
+  },
+  "appointment": {
+    "searchKeyword": "cardiology",
+    "bookingKeyword": "general",
+    "reason": "General consultation",
+    "details": "Follow-up visit"
+  },
+  "profile": {
+    "updateName": "Auto Test User"
+  },
+  "records": {
+    "sampleFile": "./test-data/sample.pdf"
+  },
+  "review": {
+    "comment": "Great consult"
+  },
+  "payment": {
+    "cardNumber": "4242424242424242",
+    "exp": "12/34",
+    "cvc": "123"
+  }
+}
