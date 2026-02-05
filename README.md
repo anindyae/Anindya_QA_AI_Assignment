@@ -4,10 +4,9 @@ HealthConnect QA Assessment
 This workspace contains the Test Plan, Sanity Test Suite, Regression Test Suite, and the Playwright automation framework.
 
 Artifacts
-- Test Plan: TestPlan_Anindya.md
-- Sanity Suite: SanityTestSuite_Anindya.csv
-- Regression Suite: RegressionTestSuite_Anindya.csv
-- Automation Framework: AutomationFramework_Anindya/
+- Test Plan: TestPlan_Anindya.docx
+- Test Suites: TestSuites_Anindya.xlsx
+- Automation Framework (zip): AutomationFramework_Anindya.zip
 
 Automation Framework (Playwright + TypeScript)
 --------------------------------------------
