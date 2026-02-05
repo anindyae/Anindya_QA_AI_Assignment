@@ -6,8 +6,6 @@
     "test": "npx playwright test",
     "test:headed": "npx playwright test --headed",
     "test:report": "npx playwright show-report",
-    "report:browser-summary": "node scripts/generate-browser-summary.js",
-    "test:report:grouped": "npx playwright test && node scripts/generate-browser-summary.js",
     "install-browsers": "npx playwright install --with-deps"
   },
   "devDependencies": {

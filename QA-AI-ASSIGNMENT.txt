@@ -1,0 +1,301 @@
+
+--- Page 1 ---
+QA  Assignment
+Assignment Overview
+Duration: 3 weeks
+Type: Individual Assessment
+Domain: HealthTech - Telemedicine Platform
+Evaluation Focus: AI Tool Proficiency in QA Activities
+￿
+Background & Context
+As part of our organization’s Native AI KRA initiative, we are evaluating the
+effectiveness of AI tools (GitHub Copilot, Cursor IDE, ChatGPT, etc.) in en-
+hancing QA engineering productivity and quality.
+This assignment simulates a real-world scenario where you’ll be testing a
+production-grade telemedicine application. Your task is to leverage AI tools to
+create comprehensive test documentation and automation frameworks.
+￿
+Assignment Objectives
+1. Demonstrate effective use of AI tools in test planning and design
+2. Create comprehensive test documentation (Sanity & Regression suites)
+3. Develop a robust UI automation framework for critical user journeys
+4. Showcase best practices in software testing and quality assurance
+￿
+Application Under Test: HealthConnect
+HealthConnect is a comprehensive telemedicine platform connecting patients
+with healthcare providers for virtual consultations and health management.
+Key Features
+￿ Authentication & User Management
+• Dual role registration (Patient & Doctor)
+• Secure login with JWT authentication
+• Profile management for both roles
+￿ ￿ Doctor Portal
+• Complete profile setup with specialization, qualifications, and availability
+1
+
+--- Page 2 ---
+• App
+ointment management dashboard
+• Patient medical record access
+• Consultation fee management
+￿ Patient Portal
+• Doctor search and filtering by specialty/location
+• Detailed doctor profiles with ratings and reviews
+• Appointment booking system
+• Medical records management
+• Multiple payment options (Credit/Debit Card, Net Banking, UPI)
+• Review and rating system
+Technology Stack
+• Frontend: React.js
+• Backend: Node.js + Express
+• Database: SQLite
+• Deployment: Docker + Docker Compose
+￿ Your Tasks
+Task 1: Test Plan Creation (25 Points)
+Create a comprehensive Test Plan document that includes:
+Required Sections:
+1. Introduction & Scope
+• Application overview
+• Testing objectives
+• In-scope and out-of-scope items
+2. Test Strategy
+• Testing levels (Unit, Integration, System, E2E)
+• Testing types to be performed
+• Entry and exit criteria
+3. Test Environment
+• Hardware/software requirements
+• Test data requirements
+• Environment setup details
+4. Resource Planning
+• Roles and responsibilities
+• Tools and technologies
+• Timeline and milestones
+5. Risk Assessment
+• Potential risks
+2
+
+--- Page 3 ---
+• Mitigation
+strategies
+6. Defect Management
+• Defect lifecycle
+• Severity and priority classification
+• Reporting process
+Deliverable Format:
+• Document format: PDF or DOCX
+• File name: TestPlan_[YourName].pdf
+• Page limit: 8-15 pages
+Task 2: Manual Sanity Test Suite (25 Points)
+Design a Sanity Test Suite covering critical user journeys and core function-
+alities.
+Coverage Requirements: Target: 20-30 test cases
+Test Case Template: Each test case must include: - Test ID - Test Title -
+Module/Feature - Priority (P0/P1/P2) - Test Type (Functional/UI/Integration)
+- Preconditions - Test Steps (numbered and detailed) - Expected Result - Test
+Data - Status
+Deliverable Format:
+• Excel file (.xlsx) with proper formatting
+• Sheet name: “Sanity Test Suite”
+• File name: SanityTestSuite_[YourName].xlsx
+T
+ask 3: Manual Regression Test Suite (25 Points)
+Design a comprehensive Regression Test Suite covering:
+Coverage Requirements: 1. Functional Testing (60%) 2. Negative
+Testing (20%) 3. Edge Cases (10%) 4. Security Testing (5%) 5. Per-
+formance Testing (5%) Target: 80-120 test cases
+Deliverable Format:
+• Excel file (.xlsx) with proper formatting
+• Sheet name: “Regression Test Suite”
+• File name: RegressionTestSuite_[YourName].xlsx
+• Can be combined with Sanity suite in one file with two sheets
+3
+
+--- Page 4 ---
+T
+ask 4: UI Automation Framework (25 Points)
+Develop a automation framework implementing the Sanity Test Suite , in a
+framework of your choice.
+Framework Requirements: 1. Mandatory Features - ￿ Page Object
+Model (POM) - Proper abstraction and reusability - ￿ Test Data Manage-
+ment - Externalized test data - ￿ Reusable Functions - Common utilities
+and helpers - ￿ Assertions - Proper validation points - ￿ Wait Strategies -
+Explicit waits, no hard-coded delays - ￿ Reports - HTML test execution re-
+ports - ￿ Screenshots - On test failure - ￿ Cross-browser - Configuration
+for Chrome, Firefox, Edge - ￿ Documentation - README with setup and
+execution instructions
+2. Test Coverage - Automate ALL test cases from your Sanity Test Suite
+- Minimum 15-20 automated test cases - Each test must be independent and
+executable in any order
+3. Code Quality - Clean, readable code with proper comments - Consistent
+naming conventions - Error handling and try-catch blocks - No hard-coded val-
+ues (use config/test data files)
+4. Execution Requirements - All tests must pass on first run - Execution
+time < 10 minutes for full suite - Generate HTML report after execution -
+Support headless and headed modes
+Deliverable Format:
+• Complete automation framework folder
+• File name: AutomationFramework_[YourName].zip
+• Include README with:
+– Setup instructions
+– How to run tests
+– Report location
+– Prerequisites
+￿ Deliverables Summary
+# Deliverable F
+ormat Points
+1
+Test Plan PDF/DOCX 25
+2 Sanity Test Suite Excel (.xlsx) 25
+3 Regression Test Suite Excel (.xlsx) 25
+4 UI Automation Framework ZIP 25
+4
+
+--- Page 5 ---
+#
+Deliverable Format Points
+TOT
+AL 100
+￿
+Evaluation Criteria
+Task 1: Test Plan (25 Points)
+Criteria P
+oints Details
+Completeness 8 All
+required sections
+included with adequate
+detail
+Quality & Clarity 7 Well-structured, clear
+language, professional
+presentation
+Test Strategy 5 Comprehensive strategy
+covering all testing
+types
+Risk Assessment 3 Realistic risks identified
+with mitigation plans
+Practicality 2 Feasible and
+implementable in
+real-world scenario
+T
+ask 2: Sanity Test Suite (25 Points)
+Criteria P
+oints Details
+Co
+verage 10 All critical paths
+covered (15+ must-have
+scenarios)
+Test Case Quality 8 Clear steps, expected
+results, proper test data
+Structure 4 Proper formatting, IDs,
+priorities, traceability
+Doctor Registration 3 Comprehensive doctor
+registration test cases
+included
+T
+ask 3: Regression Test Suite (25 Points)
+5
+
+--- Page 6 ---
+Criteria P
+oints Details
+Co
+verage Breadth 10 All modules and
+features covered (80+
+test cases)
+Test Scenario Depth 8 Negative, edge cases,
+security, performance
+included
+Test Case Quality 4 Detailed steps, data,
+expected results
+Doctor Registration 3 Comprehensive doctor
+registration scenarios
+(positive & negative)
+T
+ask 4: UI Automation Framework (25 Points)
+Criteria P
+oints Details
+F
+ramework Design 7 POM implementation,
+proper structure,
+scalability
+Code Quality 6 Clean code, best
+practices,
+maintainability
+Test Coverage 5 All sanity scenarios
+automated including
+doctor registration
+Execution & Reporting 4 Tests pass, reports
+generated, proper
+assertions
+Documentation 3 Clear README with
+setup and execution
+steps
+￿ Application Access
+• http://18.142.250.249:5000/ 
+6
+
+--- Page 7 ---
+￿ Submission Guidelines
+Submission Method
+Submit all deliverables to: qaainative@talentica.com
+Naming Convention
+[YourName]_QA_AI_Assignment/
+￿￿￿ TestPlan_[YourName].pdf
+￿￿￿ TestSuites_[YourName].xlsx
+￿￿￿ AutomationFramework_[YourName].zip
+Submission Checklist
+□ Test Plan document (PDF/DOCX)
+□ Excel file with Sanity suite
+□ Excel file with Regression suite (or combined Excel with 2 sheets)
+□ Automation framework ZIP file
+□ README included in automation framework
+□ All files named correctly
+□ Automation tests verified to run successfully
+￿
+Important Notes
+AI Tool Usage
+• REQUIRED: Use AI tools (Copilot, Cursor, ChatGPT) to enhance pro-
+ductivity
+• REQUIRED: Understand and be able to explain all submitted work
+• REVIEW: Verify AI-generated content for accuracy and completeness
+• CUSTOMIZE: Adapt AI suggestions to application-specific scenarios
+Prohibited Activities
+• ￿ Copying from other candidates
+• ￿ Submitting AI-generated content without review/understanding
+• ￿ Plagiarizing test cases from public sources
+• ￿ Using pre-built frameworks without customization
+Quality Over Quantity
+• Focus on quality test cases rather than high numbers
+• Ensure automation code is maintainable and follows best practices
+• Test data should be realistic and cover various scenarios
+7
+
+--- Page 8 ---
+￿
+Tips for Success
+1. Explore the Application Thoroughly
+• Spend adequate time understanding all features
+• Try both patient and doctor workflows
+• Identify edge cases during exploration
+2. Leverage AI Tools Effectively
+• Use AI for boilerplate code generation
+• Get help with test data generation
+• Validate AI suggestions with documentation
+3. Follow Best Practices
+• Write clear, concise test cases
+• Use proper coding standards in automation
+• Document assumptions and decisions
+4. Test Your Deliverables
+• Run all automated tests before submission
+• Verify Excel formatting is professional
+• Proofread test plan document
+5. Time Management
+• Don’t spend too much time on one task
+• Leave buffer time for debugging
+• Submit on time (late submissions may not be evaluated)
+￿ Learning Outcomes
+By completing this assignment, you will: - Gain hands-on experience with AI-
+assisted testing - Develop comprehensive test documentation skills - Build a
+production-ready automation framework - Understand end-to-end testing of a
+real-world application - Demonstrate proficiency in modern QA practices
+Best of luck with your assignment! ￿
+8

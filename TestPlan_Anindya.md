@@ -15,7 +15,6 @@ Test Plan — HealthConnect
 - All planned Sanity tests pass.
 - High-severity defects (P0) are fixed or have accepted mitigations documented.
 - Automation tests execute successfully and generate HTML reports with screenshots for failures.
-- Browser-grouped summary report generated for chromium, firefox, and edge.
 - Landing page (unauthenticated) CTA check included in Sanity suite (S-021).
 
 3. Test Environment
@@ -119,7 +118,6 @@ Database seed/reset (optional, example instruction to include in README):
 Report locations (Automation)
 -----------------------------
 - Consolidated HTML report: `AutomationFramework_Anindya/reports/html/index.html`
-- Browser-grouped summary: `AutomationFramework_Anindya/reports/html/browser-summary.html`
 
 Appendix: Test Data & Commands
 ------------------------------

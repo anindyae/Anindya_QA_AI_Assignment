@@ -33,8 +33,8 @@ HEADLESS=false npx playwright test
 ```
 
 Reports
-- HTML report generated in `AutomationFramework_Anindya/reports/html`.
-Use `npx playwright show-report` to open.
+- Consolidated HTML report: AutomationFramework_Anindya/reports/html/index.html
+- Use `npx playwright show-report` to open the latest report.
 
 Notes
 - Test data is externalized in `test-data/testData.json`.

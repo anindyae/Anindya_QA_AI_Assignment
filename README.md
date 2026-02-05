@@ -12,7 +12,8 @@ Artifacts
 Automation Framework (Playwright + TypeScript)
 --------------------------------------------
 Prerequisites
-- Node.js 18+ and npm installed
+- Node 16+ installed
+- Recommend installing Playwright browsers: `npm run install-browsers`
 
 Setup
 ```
@@ -30,11 +31,22 @@ npx playwright test
 ```
 npx playwright test --headed
 ```
+- Override base URL:
+```
+BASE_URL=http://your-app-url npx playwright test
+```
+- Force headed mode via env:
+```
+HEADLESS=false npx playwright test
+```
 
 Reports
 - Consolidated HTML report: AutomationFramework_Anindya/reports/html/index.html
-- Browser-grouped summary: AutomationFramework_Anindya/reports/html/browser-summary.html
+- Use `npx playwright show-report` to open the latest report.
 
 Notes
 - Base URL is configured in AutomationFramework_Anindya/test-data/testData.json or via BASE_URL env var.
+- Test data is externalized in AutomationFramework_Anindya/test-data/testData.json.
+- Add sample file AutomationFramework_Anindya/test-data/sample.pdf if you want record upload tests to exercise real uploads.
 - Cross-browser projects: chromium, firefox, edge.
+- Use `--project=firefox` to run a single browser.
